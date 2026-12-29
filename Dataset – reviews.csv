@@ -1,0 +1,31 @@
+review,sentiment
+"This product is excellent",Positive
+"I love this product",Positive
+"Very good quality",Positive
+"Amazing experience",Positive
+"Product is fantastic",Positive
+"Really worth the money",Positive
+"Very happy with this purchase",Positive
+"Excellent customer service",Positive
+"Best product ever",Positive
+"I am satisfied with this product",Positive
+"This product is very bad",Negative
+"Poor quality product",Negative
+"I hate this product",Negative
+"Worst experience ever",Negative
+"Very disappointed",Negative
+"Not worth the money",Negative
+"Product stopped working",Negative
+"Terrible customer service",Negative
+"I will never buy this again",Negative
+"Completely waste of money",Negative
+"Product is okay",Neutral
+"It is an average product",Neutral
+"Nothing special about it",Neutral
+"Product is normal",Neutral
+"Average quality",Neutral
+"It is neither good nor bad",Neutral
+"Delivery was on time",Neutral
+"The product is acceptable",Neutral
+"Just an ordinary product",Neutral
+"Overall it is fine",Neutral
